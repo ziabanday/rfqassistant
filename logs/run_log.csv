@@ -1,0 +1,5 @@
+ts,session_id,intent,latency_ms,tokens_in,tokens_out,confidence,outcome
+2025-09-18T16:59:33.681569,b2a79b2d-7d94-4703-bda8-578cee9090ef,draft_rfq,7211,367,264,0.85,answered
+2025-09-18T16:59:45.102829,3bfd932d-18cf-4f3f-a203-0fb27ec75c4a,draft_rfq,7414,386,278,0.85,answered
+2025-09-18T17:44:47.395643+00:00,b9b6e955-791d-4ff3-9ea9-56d0187afdc4,draft_rfq,7732,366,283,0.85,answered
+2025-09-18T17:44:59.733939+00:00,2f378a35-f974-4082-8093-6890ed0e4d44,draft_rfq,8790,386,253,0.85,answered

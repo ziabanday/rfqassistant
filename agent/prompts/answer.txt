@@ -1,0 +1,9 @@
+Compose a concise answer grounded only in the provided context snippets.
+Return JSON with fields:
+{
+  "answer": "...",
+  "citations": [{"source":"...","loc":"..."}],
+  "confidence": 0.0,
+  "followups": [],
+  "limits": {"token_spent": 0, "time_ms": 0}
+}

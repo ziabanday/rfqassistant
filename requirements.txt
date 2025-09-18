@@ -1,0 +1,11 @@
+langchain
+langgraph
+psycopg2-binary
+openai
+pgvector
+pydantic
+fastapi
+uvicorn
+pdfplumber
+markdown
+python-dotenv
